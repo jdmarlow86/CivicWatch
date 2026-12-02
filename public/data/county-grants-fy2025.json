@@ -1,7 +1,7 @@
 {
   "source": "Tennessee Comptroller of the Treasury, county annual financial reports",
   "fiscalYear": 2025,
-  "generatedAt": "2026-11-01",
+  "generatedAt": "2026-12-02",
   "method": "Parallel downloads with targeted extraction from the official grant schedule; values remain provisional until manually checked.",
   "counties": {
     "Anderson": {
